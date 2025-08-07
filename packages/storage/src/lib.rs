@@ -30,6 +30,7 @@ mod client_storage;
 mod persistence;
 
 pub use client_storage::{LocalStorage, SessionStorage};
+use dioxus::core::{current_scope_id, generation, needs_update};
 use dioxus::logger::tracing::trace;
 use futures_util::stream::StreamExt;
 pub use persistence::{
@@ -38,6 +39,9 @@ pub use persistence::{
 use std::cell::RefCell;
 use std::rc::Rc;
 
+use crate::dioxus_core::ReactiveContext;
+#[cfg(not(target_family = "wasm"))]
+pub use client_storage::{set_dir_name, set_directory};
 use dioxus::prelude::*;
 use serde::{Serialize, de::DeserializeOwned};
 use std::any::Any;
@@ -46,9 +50,6 @@ use std::ops::{Deref, DerefMut};
 use std::sync::Arc;
 use tokio::sync::watch::error::SendError;
 use tokio::sync::watch::{Receiver, Sender};
-
-#[cfg(not(target_family = "wasm"))]
-pub use client_storage::{set_dir_name, set_directory};
 
 /// A storage hook that can be used to store data that will persist across application reloads. This hook is generic over the storage location which can be useful for other hooks.
 ///

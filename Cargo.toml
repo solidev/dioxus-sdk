@@ -16,20 +16,21 @@ package.repository = "https://github.com/DioxusLabs/sdk/"
 
 [workspace.dependencies]
 # Workspace
-dioxus-sdk = { path = "packages/sdk", version = "0.7.0-alpha.1" }
-dioxus-time = { path = "packages/time", version = "0.1.0-alpha.1" }
-dioxus_storage = { path = "packages/storage", version = "0.1.0-alpha.1" }
-dioxus-geolocation = { path = "packages/geolocation", version = "0.1.0-alpha.1" }
-dioxus-notification = { path = "packages/notification", version = "0.1.0-alpha.1" }
-dioxus-sync = { path = "packages/sync", version = "0.1.0-alpha.1" }
-dioxus-util = { path = "packages/util", version = "0.1.0-alpha.1" }
-dioxus-window = { path = "packages/window", version = "0.1.0-alpha.1" }
+dioxus-sdk = { path = "packages/sdk" }
+dioxus-time = { path = "packages/time" }
+dioxus_storage = { path = "packages/storage" }
+dioxus-geolocation = { path = "packages/geolocation" }
+dioxus-notification = { path = "packages/notification" }
+dioxus-sync = { path = "packages/sync" }
+dioxus-util = { path = "packages/util" }
+dioxus-window = { path = "packages/window" }
 
 # Dioxus
-dioxus = "0.6.0"
-dioxus-signals = "0.6.0"
-dioxus-desktop = "0.6.0"
-dioxus-config-macro = "0.6.0"
+dioxus = { git = "https://github.com/DioxusLabs/dioxus.git" }
+
+dioxus-signals = { git = "https://github.com/DioxusLabs/dioxus.git" }
+dioxus-desktop = { git = "https://github.com/DioxusLabs/dioxus.git" }
+dioxus-config-macro = { git = "https://github.com/DioxusLabs/dioxus.git" }
 
 # Deps
 cfg-if = "1.0.0"

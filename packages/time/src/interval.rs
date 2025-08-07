@@ -1,10 +1,11 @@
+use dioxus::core::Task;
+use dioxus::prelude::WritableExt;
 use dioxus::{
     dioxus_core::SpawnIfAsync,
-    prelude::{Callback, Task, Writable, spawn, use_hook},
+    prelude::{Callback, spawn, use_hook},
     signals::Signal,
 };
 use std::time::Duration;
-
 /// The interface to a debounce.
 ///
 /// You can cancel an interval with [`UseInterval::cancel`].

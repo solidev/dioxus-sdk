@@ -1,11 +1,7 @@
 use crate::{TimeoutHandle, UseTimeout, use_timeout};
-use dioxus::{
-    dioxus_core::SpawnIfAsync,
-    hooks::use_signal,
-    signals::{Signal, Writable},
-};
+use dioxus::prelude::WritableExt;
+use dioxus::{dioxus_core::SpawnIfAsync, hooks::use_signal, signals::Signal};
 use std::time::Duration;
-
 /// The interface for calling a debounce.
 ///
 /// See [`use_debounce`] for more information.
