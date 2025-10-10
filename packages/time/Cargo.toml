@@ -1,6 +1,6 @@
 [package]
 name = "dioxus-time"
-version = "0.1.0-alpha.1"
+version = "0.7.0-rc.1"
 
 description = "Timing utilities and hooks for Dioxus."
 readme = "./README.md"
@@ -18,7 +18,7 @@ dioxus = { workspace = true }
 futures = { workspace = true }
 
 [target.'cfg(not(target_family = "wasm"))'.dependencies]
-tokio = { workspace = true, features = ["time"]}
+tokio = { workspace = true, features = ["time"] }
 
 [target.'cfg(target_family = "wasm")'.dependencies]
 gloo-timers = { version = "0.3.0", features = ["futures"] }
